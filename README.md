@@ -197,3 +197,4 @@ You will need two separate terminals open: one for the backend and one for the f
 2.  **Stop the Backend Server:** Go to Terminal 1 (where the backend is running) and press `Ctrl + C`.
 3.  **Deactivate Virtual Environment (Optional):** In Terminal 1, you can type `deactivate`.
 "# Agniis" 
+"# Agni" 
