@@ -198,3 +198,4 @@ You will need two separate terminals open: one for the backend and one for the f
 3.  **Deactivate Virtual Environment (Optional):** In Terminal 1, you can type `deactivate`.
 "# Agniis" 
 "# Agni" 
+"# Agniis" 
